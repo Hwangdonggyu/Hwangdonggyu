@@ -4,6 +4,7 @@
 - 🏢 School major Academy TAB (HUFS)
 - ✈️Attended a short-term AI/SW study abroad program 2023.03.29 ~ 2024.04.07
 - 🏢 HUFS LAB HAI Undergraduate researcher 2023.12~ 2025.07
+- 🐯 KU IMPEL LAB AI Researcher & M.S. Candidate, Dept. of Artificial Intelligence 2026.09 ~
 
 ### 📚Skill
 <hr />
